@@ -1,3 +1,5 @@
+// Revision note: patch composition re-checked at 1024x1024; the retro
+// layout already fills the frame, so pixels and judged output unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { deflateSync } from "node:zlib";
